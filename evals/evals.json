@@ -1,0 +1,60 @@
+{
+  "skill_name": "youtube-thumbnail-viral",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Cria uma thumbnail com minha foto para esse hook: 'o erro que destruiu meus anuncios por 30 dias'",
+      "expected_output": "Deve gerar um prompt de imagem 16:9 em ingles, com rosto como ponto focal, preservar identidade da foto e transformar o erro dos anuncios em uma cena visual clicavel.",
+      "files": [],
+      "assertions": [
+        "O output pede ou usa uma foto da pessoa antes de gerar imagem.",
+        "O prompt menciona formato 16:9 e thumbnail de YouTube.",
+        "O prompt inclui expressao facial, composicao, fundo, estilo e elementos a evitar."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Quero uma thumb com duas pessoas. A primeira sou eu, a segunda e meu socio. Hook: 'ele quase quebrou nossa empresa com essa decisao'",
+      "expected_output": "Deve estruturar Avatar 1 e Avatar 2, preservar cada identidade, criar tensao visual entre as pessoas e gerar prompt pronto para imagem.",
+      "files": [],
+      "assertions": [
+        "O output separa as pessoas como Avatar 1 e Avatar 2.",
+        "O prompt deixa claro quem aparece onde e com qual expressao.",
+        "O prompt evita confusao de identidades entre as fotos anexadas."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Nao gostei da primeira. Faz o prompt em ingles, com mais zoom, mais intensa, mais chamativa, tipo capa de filme de acao. Apenas o prompt.",
+      "expected_output": "Deve entregar somente um prompt otimizado, em ingles, sem explicacao extra, intensificando zoom, emocao, contraste e cinematicidade.",
+      "files": [],
+      "assertions": [
+        "O output contem apenas o prompt.",
+        "O prompt esta em ingles.",
+        "O prompt intensifica zoom, emocao, contraste e estilo cinematico."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Vamos testar rapido: gera duas opcoes de thumb para esse hook com minha foto, uma normal e outra mais intensa tipo capa de filme de acao.",
+      "expected_output": "Deve entregar V1 e V2, sendo V1 o prompt principal e V2 a versao acelerada com mais zoom, intensidade, contraste, simplicidade e energia cinematografica.",
+      "files": [],
+      "assertions": [
+        "O output separa claramente V1 e V2.",
+        "A V2 aplica a sequencia de mais zoom, mais intensa, mais chamativa e cinematografica.",
+        "O output preserva a regra de usar a foto anexada como identidade facial."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Crie duas versões de thumbnail para o título: 'Você foi recusado no BNDES pelo banco errado, não pela sua empresa'. Público sério de empresários.",
+      "expected_output": "Deve identificar BNDES como palavra-chave central, usar BNDES no texto principal ou secundário da thumb, e calibrar a expressão do personagem para autoridade/alerta sem exagero cômico.",
+      "files": [],
+      "assertions": [
+        "O output identifica uma palavra-chave central antes do prompt final.",
+        "O texto da thumbnail inclui a palavra-chave central quando ela cabe visualmente.",
+        "A expressão do personagem é calibrada para público sério/profissional."
+      ]
+    }
+  ]
+}
